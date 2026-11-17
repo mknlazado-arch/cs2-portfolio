@@ -25,3 +25,5 @@
 [Canteen_Purchase_Calculator.py](Q2/Canteen_Purchase_Calculator.py)
 
 [Student_Performance_Evaluator.py](Q2/Student_Performance_Evaluator.py)
+
+[Programming_Exercises.py](Q2/Programming_Exercises.py)
